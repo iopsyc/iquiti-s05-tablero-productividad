@@ -1,0 +1,11 @@
+{
+  "name": "iquiti-s05-tablero-productividad",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tablero compartido de productividad con módulos independientes: tareas, temporizador y notas diarias.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/",
+    "serve": "python3 -m http.server 8000"
+  }
+}

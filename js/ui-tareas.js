@@ -10,7 +10,7 @@ export function montarTareas(raiz, almacenamiento, anunciar) {
     <form class="form-linea" data-form novalidate>
       <label for="nueva-tarea">Nueva tarea</label>
       <div class="form-linea__controles">
-        <input type="text" id="nueva-tarea" name="titulo" maxlength="LIMITE" autocomplete="off" placeholder="Ej. Repasar el módulo de pruebas" aria-describedby="error-tarea">
+        <input type="text" id="nueva-tarea" name="titulo" maxlength="120" autocomplete="off" placeholder="Ej. Repasar el módulo de pruebas" aria-describedby="error-tarea">
         <button type="submit" class="boton boton--primario">Agregar</button>
       </div>
       <p class="error" id="error-tarea"></p>

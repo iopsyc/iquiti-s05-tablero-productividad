@@ -5,21 +5,47 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tablero compartido de productividad</title>
   <meta name="description" content="Tablero de productividad con tareas, temporizador de enfoque y notas diarias. Proyecto de la Academia Iquiti.">
+  <meta name="theme-color" content="#1e3a5f">
+  <link rel="icon" href="img/icono.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
+
   <header class="cabecera">
-    <div class="contenedor">
-      <h1>Tablero compartido de productividad</h1>
-      <p>Organiza tus tareas, enfócate con el temporizador y escribe tus notas del día.</p>
+    <div class="contenedor cabecera__barra">
+      <img src="img/icono.svg" width="48" height="48" alt="" class="cabecera__icono">
+      <div>
+        <h1>Tablero compartido de productividad</h1>
+        <p>Organiza tus tareas, enfócate con el temporizador y escribe tus notas del día.</p>
+      </div>
     </div>
+    <nav class="contenedor navegacion" aria-label="Módulos del tablero">
+      <ul>
+        <li><a href="#modulo-tareas">Tareas</a></li>
+        <li><a href="#modulo-temporizador">Temporizador</a></li>
+        <li><a href="#modulo-notas">Notas</a></li>
+      </ul>
+    </nav>
   </header>
+
   <main id="contenido" class="contenedor tablero" tabindex="-1">
-    <p>El tablero se está construyendo por módulos.</p>
+    <noscript><p class="aviso">Este tablero necesita JavaScript para funcionar.</p></noscript>
+    <section id="modulo-tareas" class="modulo modulo--tareas" aria-labelledby="titulo-tareas"></section>
+    <section id="modulo-temporizador" class="modulo modulo--temporizador" aria-labelledby="titulo-temporizador"></section>
+    <section id="modulo-notas" class="modulo modulo--notas" aria-labelledby="titulo-notas"></section>
   </main>
+
+  <p id="anuncios" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+
   <footer class="pie">
+    <div class="contenedor pie__barra">
+      <p>Tus datos se guardan solo en este navegador. No escribas información personal sensible.</p>
+      <button type="button" class="boton boton--secundario" id="borrar-todo">Borrar todos los datos del tablero</button>
+    </div>
     <div class="contenedor"><p>Proyecto colaborativo de aprendizaje de la Academia Iquiti.</p></div>
   </footer>
+
+  <script type="module" src="js/app.js"></script>
 </body>
 </html>

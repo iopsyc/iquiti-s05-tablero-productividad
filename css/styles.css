@@ -95,8 +95,9 @@ textarea { resize: vertical; min-height: 5rem; }
 .progreso { height: 12px; border-radius: 999px; background: #e6ebf3; overflow: hidden; border: 1px solid var(--borde); }
 .progreso span { display: block; height: 100%; width: 0; background: var(--acento); transition: width 0.4s linear; }
 .modulo--temporizador[data-modo="descanso"] .progreso span { background: #2d7a4f; }
-.duraciones { display: grid; grid-template-columns: auto 1fr; gap: 0.5rem 0.75rem; align-items: center; margin-top: 1.25rem; text-align: left; }
+.duraciones { display: grid; grid-template-columns: 1fr auto; gap: 0.5rem 0.75rem; align-items: center; margin-top: 1.25rem; text-align: left; }
 .duraciones label { margin: 0; }
+.duraciones select { width: auto; min-width: 8.5rem; }
 
 /* Notas */
 .form-nota__pie { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; margin-top: 0.5rem; }
